@@ -1,0 +1,6 @@
+Roll No: 2025101080
+Name: Rudra Bhatt
+While entering album name use '_' instead of <space>
+If make file doesn't work please use this command to compile: **gcc song.c album.c playlist.c log.c main.c -o unplugged**
+and to run the file: **./unplugged**
+

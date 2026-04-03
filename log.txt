@@ -1,0 +1,18 @@
+Log cleared
+Show log
+Exit application
+Add song to playlist
+Play current song
+Play next song
+Play previous song
+List all songs
+Add song to playlist
+Add song to playlist
+Play current song
+Play next song
+Play next song
+Play next song
+Play previous song
+Play previous song
+Play previous song
+Exit application
